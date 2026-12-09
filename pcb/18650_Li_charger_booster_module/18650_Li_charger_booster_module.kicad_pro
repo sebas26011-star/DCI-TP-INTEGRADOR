@@ -567,7 +567,7 @@
       "netlist": "",
       "plot": "output/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "18650_Li_charger_booster_module.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
