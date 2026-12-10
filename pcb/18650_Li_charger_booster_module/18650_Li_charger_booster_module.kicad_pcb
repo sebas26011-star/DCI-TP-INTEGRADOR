@@ -7,6 +7,13 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "cargador y elevador de voltaje para baterias 18650 (replica)")
+		(date "2026-12-10")
+		(company "Autor: Sebastián Pinto")
+		(comment 1 "proyecto para materia de especialización DCI")
+		(comment 2 "FIUBA")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -11184,6 +11191,115 @@
 				(bold yes)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "Reglas IPC y consideraciones\n\n- IPC-2221A - Separación mínima entre pistas: 0,15 mm\n- IPC-2221A - Separación mínima entre cobre y borde de PCB: 0,5 mm\n- Ancho mínimo de pista configurado: 0,2 mm\n- Ancho predeterminado de pista: 0,3 mm\n- Corriente de carga del TP4056: hasta 1 A\n- Pistas de potencia dimensionadas según la corriente de operación\n- Etapa elevadora implementada con FP6291\n- Vías: diámetro de 1,0 mm y perforación de 0,4 mm\n- PCB de 2 capas, material FR-4 y espesor de 1,6 mm\n- Alivios térmicos aplicados a pads conectados a GND\n\n- Acabado superficial: HASL con plomo\n- Fabricante de referencia: JLCPCB"
+		(at 170.77 64.45 0)
+		(layer "Cmts.User")
+		(uuid "4970039f-3d0c-4893-9289-77555f47170a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text_box "fabricantes locales:\n- https://colcircuitos.com/circuitos-impresos-pcb/\n\n- https://microensamble.com/fabricacion-circuitos-impresos/\n\n- https://www.circuiteccolombia.com/#proceso\n\n"
+		(start 169.5 20)
+		(end 221.5 33.5)
+		(margins 1.0025 1.0025 1.0025 1.0025)
+		(layer "Cmts.User")
+		(uuid "10c9507b-fe6b-405a-8ccd-dcec8332dbd9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(border yes)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(knockout no)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
+		(uuid "606b05be-af9c-4c94-a7f2-3b82a6a5ddc2")
+		(pts
+			(xy 24.7 88.24) (xy 129.47 88.22)
+		)
+		(height 12.56)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "104.77"
+			(at 77.085 99.65 0)
+			(layer "Dwgs.User")
+			(uuid "606b05be-af9c-4c94-a7f2-3b82a6a5ddc2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Dwgs.User")
+		(uuid "878430d9-21a2-43ec-b186-97b8bfd0c659")
+		(pts
+			(xy 129.51 22.75) (xy 129.49 88.22)
+		)
+		(height 14.42)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "65.47"
+			(at 142.78 55.485 90)
+			(layer "Dwgs.User")
+			(uuid "878430d9-21a2-43ec-b186-97b8bfd0c659")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 	)
 	(segment
